@@ -1,0 +1,69 @@
+name: Publish SideStore assets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'distribution/**'
+      - '.github/workflows/publish.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Check the release files
+        id: version
+        run: |
+          python3 - <<'PY'
+          import json, os, plistlib, re, zipfile
+          from pathlib import Path
+
+          files = Path('distribution')
+          ipa = files / 'MyAIRing.ipa'
+          source = json.loads((files / 'source.json').read_text())
+          app, = source['apps']
+          version, = app['versions']
+          tag = 'v' + version['version']
+          assert re.fullmatch(r'v\d+\.\d+\.\d+', tag)
+          release = 'https://github.com/' + os.environ['GITHUB_REPOSITORY'] + '/releases'
+          assert source['sourceURL'] == release + '/latest/download/source.json'
+          assert version['downloadURL'] == release + '/download/' + tag + '/MyAIRing.ipa'
+          assert app['iconURL'] == release + '/download/' + tag + '/MyAIRing.png'
+          assert version['size'] == ipa.stat().st_size
+          with zipfile.ZipFile(ipa) as archive:
+              assert archive.testzip() is None
+              info = plistlib.loads(archive.read('Payload/MyAIRing.app/Info.plist'))
+          assert info['CFBundleIdentifier'] == app['bundleIdentifier'] == 'com.diy.myairing'
+          assert info['CFBundleShortVersionString'] == version['version']
+          assert (files / 'MyAIRing.png').read_bytes().startswith(b'\x89PNG\r\n\x1a\n')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              print(f'tag={tag}', file=output)
+          PY
+
+      - name: Attach files and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ steps.version.outputs.tag }}
+        run: |
+          set -euo pipefail
+          if state=$(gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft); then
+            if [[ "$state" != true ]]; then
+              echo "This version is already published."
+              exit 0
+            fi
+          else
+            gh release create "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+              --draft --title "MyAIRing $RELEASE_TAG" --notes "MyAIRingのSideStore向け配布です。"
+          fi
+          gh release upload "$RELEASE_TAG" distribution/MyAIRing.ipa distribution/source.json distribution/MyAIRing.png \
+            --repo "$GITHUB_REPOSITORY" --clobber
+          gh release edit "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --draft=false --latest
