@@ -9,15 +9,15 @@
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
       "localizedDescription": "指輪型のMyAIRingから音楽を操作し、Geminiに音声で質問できます。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.1.1/MyAIRing.png",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.2.0/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.1.1",
-          "date": "2026-12-05T22:50:55+00:00",
-          "localizedDescription": "設定から最新版を確認できます。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.1.1/MyAIRing.ipa",
-          "size": 189782,
+          "version": "1.2.0",
+          "date": "2026-12-05T23:25:29+00:00",
+          "localizedDescription": "Aボタンの4つの押し方に音楽操作、Gemini録音、読み上げなどを割り当てられます。Aの設定変更にはリングのファームウェア1.1.0が必要です。Geminiへの回答指示も追加しました。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.2.0/MyAIRing.ipa",
+          "size": 214560,
           "minOSVersion": "16.0"
         }
       ]
