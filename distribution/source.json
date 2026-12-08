@@ -9,15 +9,15 @@
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
       "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.5.0/MyAIRing.png",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.6.0/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.5.0",
-          "date": "2026-12-08T18:03:14+00:00",
-          "localizedDescription": "リングのバッテリー残量の常時表示と、アプリ同梱ファームウェアのBluetooth遠隔アップデート（OTA DFU）に対応しました。初回のみUSBでファームウェア1.5.0を書き込むと、以降はアプリからワンタップでリングを更新できます。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.5.0/MyAIRing.ipa",
-          "size": 739063,
+          "version": "1.6.0",
+          "date": "2026-12-08T18:54:06+00:00",
+          "localizedDescription": "録音上限時間の変更（最大10分）・パケット途絶タイムアウト・無音自動停止・ファイル逐次保存＆無音補間・録音開始/終了の通知音・DeepSeek残高/使用額表示・X/Y/Z複数軸フリック対応を追加しました。アプリからBluetoothでリングのファームウェア1.6.0へそのまま更新できます。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.6.0/MyAIRing.ipa",
+          "size": 854772,
           "minOSVersion": "16.0"
         }
       ]
