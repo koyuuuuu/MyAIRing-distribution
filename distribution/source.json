@@ -8,16 +8,16 @@
       "bundleIdentifier": "com.diy.myairing",
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
-      "localizedDescription": "指輪型のMyAIRingから音楽を操作し、Geminiに音声で質問できます。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.3.2/MyAIRing.png",
+      "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.4.0/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.3.2",
-          "date": "2026-12-08T13:13:10+00:00",
-          "localizedDescription": "SideStoreと同じリングのアイコンをiPhoneのホーム画面に表示するようにしました。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.3.2/MyAIRing.ipa",
-          "size": 505616,
+          "version": "1.4.0",
+          "date": "2026-12-08T17:13:28+00:00",
+          "localizedDescription": "DeepSeek音声対話、Flash／V4 Pro、Thinkingの切り替え、Stella／Tideの読み上げを追加しました。フリックの軸・左右反転・回転速度・角度の調整にはリングのファームウェア1.4.0が必要です。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.4.0/MyAIRing.ipa",
+          "size": 577319,
           "minOSVersion": "16.0"
         }
       ]
