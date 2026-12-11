@@ -8,16 +8,16 @@
       "bundleIdentifier": "com.diy.myairing",
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
-      "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。ローカル音声生成（speech.cpp / Irodori-TTS）によるにいなの声での読み上げに対応しています。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.7.0/MyAIRing.png",
+      "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.7.1/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.7.0",
-          "date": "2026-12-11T18:41:30+00:00",
-          "localizedDescription": "speech.cpp (v0.16.0 / Irodori-TTS + Metal) によるにいなの声でのローカル音声生成を追加しました。Gemini・DeepSeek両方のAI回答をにいなの声で読み上げ、内容に応じたトーン自動切替、にいな口調＆名前呼びルール（既定ON・トグル切替可）、モデルダウンロード＆SHA-256検証、音声キャッシュ、実機ベンチマークに対応しています。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.7.0/MyAIRing.ipa",
-          "size": 4648015,
+          "version": "1.7.1",
+          "date": "2026-12-11T19:33:02+00:00",
+          "localizedDescription": "Bluetooth無線ファームウェア更新（OTA）と録音リモート停止コマンドがSoftDevice S140のWrite応答仕様によりタイムアウトする不具合を修正しました。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.7.1/MyAIRing.ipa",
+          "size": 4648593,
           "minOSVersion": "16.0"
         }
       ]
