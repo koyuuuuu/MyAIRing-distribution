@@ -9,15 +9,15 @@
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
       "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.7.1/MyAIRing.png",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.7.2/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.7.1",
-          "date": "2026-12-11T19:33:02+00:00",
-          "localizedDescription": "Bluetooth無線ファームウェア更新（OTA）と録音リモート停止コマンドがSoftDevice S140のWrite応答仕様によりタイムアウトする不具合を修正しました。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.7.1/MyAIRing.ipa",
-          "size": 4648593,
+          "version": "1.7.2",
+          "date": "2026-12-11T19:54:11+00:00",
+          "localizedDescription": "複数軸フリック設定（45バイト）のLong Write処理漏れと旧バージョンのY/Z軸移行ズレを修正し、フリックによる音楽操作・アプリ操作が確実に動作するようにしました。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.7.2/MyAIRing.ipa",
+          "size": 4646913,
           "minOSVersion": "16.0"
         }
       ]
