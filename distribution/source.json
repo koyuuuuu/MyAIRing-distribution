@@ -9,15 +9,15 @@
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
       "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.11.0/MyAIRing.png",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.11.1/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.11.0",
-          "date": "2026-12-12T10:11:05+00:00",
-          "localizedDescription": "MyAIRingを更新しました。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.11.0/MyAIRing.ipa",
-          "size": 4966475,
+          "version": "1.11.1",
+          "date": "2026-12-12T10:56:03+00:00",
+          "localizedDescription": "会話の「再生・再生成・再回答」ボタンを大きく3連配置し、回答文章ログからも直接再生・音声再生成・再回答ができるようにしました。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.11.1/MyAIRing.ipa",
+          "size": 4985095,
           "minOSVersion": "16.0"
         }
       ]
