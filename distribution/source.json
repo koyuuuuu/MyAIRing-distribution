@@ -9,15 +9,15 @@
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
       "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.14.0/MyAIRing.png",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.14.1/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.14.0",
-          "date": "2026-12-12T15:02:29+00:00",
-          "localizedDescription": "iPhoneアプリ・Windows参照音声スタジオの両方に、波形を見ながら不要部分を何度でもカットして前後を自動結合（15msクロスフェード）＆結合後試聴できるトリミングGUIと、吐息・ブレスを守るやさしい完全無音自動カット（-50dB未満・0.7秒以上・前後0.22秒保護）を実装しました。既存参照音声の再トリミングにも対応しています。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.14.0/MyAIRing.ipa",
-          "size": 5366615,
+          "version": "1.14.1",
+          "date": "2026-12-12T20:00:09+00:00",
+          "localizedDescription": "PCサーバー音声生成もフォアグラウンドと同様に文章を文単位で分割し、1文目ができた瞬間にすぐ再生開始しつつ2文目以降を裏で先読み生成してシームレスに繋ぐストリーミング方式へ変更しました。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.14.1/MyAIRing.ipa",
+          "size": 5382431,
           "minOSVersion": "16.0"
         }
       ]
