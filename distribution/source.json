@@ -9,15 +9,15 @@
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
       "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.12.1/MyAIRing.png",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.12.2/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.12.1",
-          "date": "2026-12-12T12:29:40+00:00",
-          "localizedDescription": "録音中に「取りやめ」ボタンを送信ボタンの横に並べ、ボタンA/Bおよびフリックからも「録音を取りやめる（送信しない）」を割り当てられるようにしました（同梱ファームウェア1.7.3でリング録音中のフリック取りやめにも対応）。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.12.1/MyAIRing.ipa",
-          "size": 5137794,
+          "version": "1.12.2",
+          "date": "2026-12-12T13:02:30+00:00",
+          "localizedDescription": "プロンプト内で {{voice_name}} / {{話者名}} を使って選択中の参照音声名をAIへ渡せるようにし、音声生成中ステータスや口調設定ラベルも選択中の参照音声名に合わせて自動表示されるようにしました。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.12.2/MyAIRing.ipa",
+          "size": 5145105,
           "minOSVersion": "16.0"
         }
       ]
