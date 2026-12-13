@@ -9,15 +9,15 @@
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
       "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.16.0/MyAIRing.png",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.16.1/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.16.0",
-          "date": "2026-12-13T11:46:32+00:00",
-          "localizedDescription": "Meta Model API（Muse Spark / Muse Voice Transcribe）および任意のカスタム OpenAI 互換 API に対応しました。さらに全プロバイダ（Gemini / DeepSeek / Meta / カスタム）で利用可能なモデル一覧を自動取得し、新モデル追加時に自動で検知・選択反映できる機能を追加しました。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.16.0/MyAIRing.ipa",
-          "size": 5589801,
+          "version": "1.16.1",
+          "date": "2026-12-13T12:16:30+00:00",
+          "localizedDescription": "Meta (Muse) 音声文字起こし時にリング録音（8kHz）やiPhone録音（CoreAudio FLLRチャンク付き）で発生していた「unsupported wav format」エラーを修正しました（自動で24kHz標準WAVへ正規化して送信）。また、Meta利用時も読み上げ音声（にいな音声など）が最優先で使われることが分かりやすい表記に改善しました。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.16.1/MyAIRing.ipa",
+          "size": 5594693,
           "minOSVersion": "16.0"
         }
       ]
