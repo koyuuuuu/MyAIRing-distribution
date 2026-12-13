@@ -9,15 +9,15 @@
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
       "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.16.1/MyAIRing.png",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.17.0/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.16.1",
-          "date": "2026-12-13T12:16:30+00:00",
-          "localizedDescription": "Meta (Muse) 音声文字起こし時にリング録音（8kHz）やiPhone録音（CoreAudio FLLRチャンク付き）で発生していた「unsupported wav format」エラーを修正しました（自動で24kHz標準WAVへ正規化して送信）。また、Meta利用時も読み上げ音声（にいな音声など）が最優先で使われることが分かりやすい表記に改善しました。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.16.1/MyAIRing.ipa",
-          "size": 5594693,
+          "version": "1.17.0",
+          "date": "2026-12-13T13:02:11+00:00",
+          "localizedDescription": "生成音声の2段階自動品質チェック＆バックグラウンド部分修復機能（第1段階：音響・長さ・無音・ノイズ・語尾切れ／第2段階：PC側ローカルWhisper・iPhoneオンデバイス音声認識による逆文字起こし照合）を追加しました。1回目の再生速度は落とさず、問題のある文だけ裏で再生成して2回目以降の再生へ自動反映します。また、回答指示の上限を300文字から4,000文字へ拡張しました。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.17.0/MyAIRing.ipa",
+          "size": 5710245,
           "minOSVersion": "16.0"
         }
       ]
