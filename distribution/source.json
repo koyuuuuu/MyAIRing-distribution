@@ -9,15 +9,15 @@
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
       "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.15.0/MyAIRing.png",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.15.1/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.15.0",
-          "date": "2026-12-12T20:24:15+00:00",
-          "localizedDescription": "音質・参照音声の再現性を維持したまま喋り出し時間を大幅短縮：DeepSeek SSEストリーミング受信による1文目先行TTS、1発目チャンクの自然な早切り（First-Chunk Fast Start）、PCサーバーのリアルタイムPCMチャンクストリーミング（/synthesize-stream・実測TTFA約1.3秒）を実装しました。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.15.0/MyAIRing.ipa",
-          "size": 5440889,
+          "version": "1.15.1",
+          "date": "2026-12-13T07:08:18+00:00",
+          "localizedDescription": "会話ごとに「文字起こし:〇s / AI1文目:〇s / 音声生成:〇s / 合計:〇s」とAI全文完了までの所要時間を「リングのイベント → ログ」へ出力するようにしました。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.15.1/MyAIRing.ipa",
+          "size": 5446720,
           "minOSVersion": "16.0"
         }
       ]
