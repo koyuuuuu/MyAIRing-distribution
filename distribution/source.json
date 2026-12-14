@@ -9,15 +9,15 @@
       "developerName": "MyAIRing",
       "subtitle": "リングで操作する音声アシスタント",
       "localizedDescription": "指輪型のMyAIRingから音楽を操作し、GeminiやDeepSeekに音声で質問できます。",
-      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.17.0/MyAIRing.png",
+      "iconURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.18.0/MyAIRing.png",
       "tintColor": "376D94",
       "versions": [
         {
-          "version": "1.17.0",
-          "date": "2026-12-13T13:02:11+00:00",
-          "localizedDescription": "生成音声の2段階自動品質チェック＆バックグラウンド部分修復機能（第1段階：音響・長さ・無音・ノイズ・語尾切れ／第2段階：PC側ローカルWhisper・iPhoneオンデバイス音声認識による逆文字起こし照合）を追加しました。1回目の再生速度は落とさず、問題のある文だけ裏で再生成して2回目以降の再生へ自動反映します。また、回答指示の上限を300文字から4,000文字へ拡張しました。",
-          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.17.0/MyAIRing.ipa",
-          "size": 5710245,
+          "version": "1.18.0",
+          "date": "2026-12-14T04:53:55+00:00",
+          "localizedDescription": "マイク入力デバイス選択機能を追加しました。リングだけでなく、iPhone本体マイクや接続中のBluetoothイヤホン・有線ヘッドセット・USBマイクから録音でき、リング操作（ボタン長押し・フリック）をトリガーにイヤホン／iPhoneで高音質録音することも可能です。メイン画面のマイクボタン横に現在の接続状況表示とクイック切替・デフォルト設定メニューを追加しました。",
+          "downloadURL": "https://github.com/koyuuuuu/MyAIRing-distribution/releases/download/v1.18.0/MyAIRing.ipa",
+          "size": 5775061,
           "minOSVersion": "16.0"
         }
       ]
